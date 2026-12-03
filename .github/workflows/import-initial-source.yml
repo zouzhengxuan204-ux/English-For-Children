@@ -1,0 +1,57 @@
+name: Import verified project snapshot
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-initial-source.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    if: github.repository == 'zouzhengxuan204-ux/English-For-Children'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Expand and verify the original source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth"
+          git clone --single-branch --branch main "https://github.com/${GITHUB_REPOSITORY}.git" source
+          cd source
+          git config core.autocrlf false
+          python3 - <<'PY'
+          import hashlib, pathlib, stat, zipfile
+          archive = pathlib.Path('Little-English-Adventure.zip')
+          expected = 'cf4198d5a5f404b52a04f4ef52c35566219cb9c2c1b4bf03d31e2426243771d5'
+          assert hashlib.sha256(archive.read_bytes()).hexdigest() == expected, 'Archive checksum mismatch'
+          root = pathlib.Path.cwd().resolve()
+          with zipfile.ZipFile(archive) as zipped:
+              files = [entry for entry in zipped.infolist() if not entry.is_dir()]
+              assert len(files) == 1234, 'Unexpected file count'
+              assert sum(entry.filename.endswith('.mp3') for entry in files) == 1106, 'Unexpected audio count'
+              for entry in files:
+                  relative = pathlib.PurePosixPath(entry.filename)
+                  assert not relative.is_absolute() and '..' not in relative.parts
+                  assert relative.parts[0] not in {'.git', '.github', 'work', 'node_modules', 'dist'}
+                  assert not stat.S_ISLNK(entry.external_attr >> 16), 'Symlink not allowed'
+                  target = root.joinpath(*relative.parts)
+                  assert target.resolve().is_relative_to(root)
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  target.write_bytes(zipped.read(entry))
+                  target.chmod(0o755 if entry.external_attr >> 16 & 0o111 else 0o644)
+          print('Verified and extracted 1234 source files, including 1106 MP3 files.')
+          PY
+          git rm -- Little-English-Adventure.zip
+          git add --all
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Import complete verified app source and 1106 audio files'
+          git push origin HEAD:main
