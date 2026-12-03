@@ -1,0 +1,20 @@
+[
+  {
+    "text": "Look! Noodles!",
+    "accent": "en-GB",
+    "peak": 1.0874485969543457,
+    "aboveFullScale": 3,
+    "longestRun": 3,
+    "totalSamples": 51480,
+    "note": "Float decode measurement only; neither confirms nor excludes perceptible distortion. Human review remains required."
+  },
+  {
+    "text": "Let’s try together!",
+    "accent": "en-GB",
+    "peak": 1.190862774848938,
+    "aboveFullScale": 5,
+    "longestRun": 5,
+    "totalSamples": 55080,
+    "note": "Float decode measurement only; neither confirms nor excludes perceptible distortion. Human review remains required."
+  }
+]

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800" fill="none">
+  <title>上海陆家嘴的温柔夜色</title>
+  <desc>原创矢量插画：东方明珠、金茂大厦、环球金融中心、上海中心与黄浦江灯光。</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="800" gradientUnits="userSpaceOnUse"><stop stop-color="#111c46"/><stop offset=".58" stop-color="#3b416f"/><stop offset="1" stop-color="#bd7b98"/></linearGradient>
+    <linearGradient id="water" x2="0" y1="635" y2="800" gradientUnits="userSpaceOnUse"><stop stop-color="#303d70"/><stop offset="1" stop-color="#101f46"/></linearGradient>
+    <linearGradient id="pearl" x1="0" x2="1"><stop stop-color="#b568ab"/><stop offset=".5" stop-color="#f1a8c9"/><stop offset="1" stop-color="#7c5c9d"/></linearGradient>
+    <linearGradient id="glass"><stop stop-color="#32496d"/><stop offset=".5" stop-color="#688b9b"/><stop offset="1" stop-color="#25365d"/></linearGradient>
+    <linearGradient id="gold"><stop stop-color="#71698c"/><stop offset=".6" stop-color="#cbb48d"/><stop offset="1" stop-color="#536680"/></linearGradient>
+    <pattern id="windows" width="22" height="27" patternUnits="userSpaceOnUse"><rect x="7" y="6" width="4" height="9" rx="1" fill="#f4d8a2" opacity=".65"/><rect x="15" y="6" width="3" height="9" rx="1" fill="#b2cee3" opacity=".35"/></pattern>
+    <pattern id="lines" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M0 14h15" stroke="#d4d9ec" stroke-opacity=".4"/></pattern>
+    <radialGradient id="halo"><stop stop-color="#ffe7ba" stop-opacity=".22"/><stop offset="1" stop-color="#ffe7ba" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1440v800H0z"/>
+  <circle cx="1080" cy="150" r="135" fill="url(#halo)"/><circle cx="1080" cy="150" r="31" fill="#ffe8b9"/>
+  <g fill="#e5e5f5" opacity=".7"><circle cx="90" cy="110" r="2"/><circle cx="260" cy="185" r="2"/><circle cx="410" cy="75" r="2"/><circle cx="525" cy="215" r="1.5"/><circle cx="670" cy="110" r="2"/><circle cx="888" cy="80" r="2"/><circle cx="1220" cy="88" r="2"/><circle cx="1375" cy="205" r="1.5"/><circle cx="965" cy="245" r="2"/></g>
+  <g stroke="#e7dcf2" stroke-linecap="round" opacity=".75"><path d="M570 80v10m-5-5h10M1334 142v10m-5-5h10M187 280v8m-4-4h8"/></g>
+  <g fill="#65658a" opacity=".3"><path d="M0 425q90-40 180 0t180 0 180 0 180 0 180 0 180 0 180 0 180 0v250H0z"/></g>
+  <g fill="#303c65"><path d="M0 546h50v-55h35v-36h43v100h30v-75h38v40h35v-91h65v188H0zM321 590V469h49v-23h34v103h30v-57h75v129H321zM543 621V453h55v-32h40v200zM642 620V502h55v-26h51v145zM910 625V433h39v-21h39v212zM1281 626V467h48v-37h35v68h76v128z"/></g>
+  <g fill="url(#windows)" opacity=".6"><path d="M0 546h50v-55h35v-36h43v100h30v-75h38v40h35v-91h65v188H0zM321 590V469h49v-23h34v103h30v-57h75v129H321zM543 621V453h55v-32h40v200zM642 620V502h55v-26h51v145zM1281 626V467h48v-37h35v68h76v128z"/></g>
+  <!-- Oriental Pearl: two spheres, three support columns and a slender antenna. -->
+  <g stroke-linejoin="round">
+    <path d="M798 177v-63" stroke="#f1c6d7" stroke-width="4"/><path d="M793 282V177h10v105" fill="url(#glass)" stroke="#c0b0d1" stroke-width="2"/>
+    <path d="M784 336v125m14-125v125m14-125v125" stroke="#b1a7c8" stroke-width="10"/>
+    <path d="m775 502-38 121m61-113v115m23-123 38 121" stroke="#c1afc9" stroke-width="15"/>
+    <ellipse cx="798" cy="307" rx="37" ry="34" fill="url(#pearl)" stroke="#f7b7d4" stroke-width="2"/>
+    <ellipse cx="798" cy="481" rx="59" ry="50" fill="url(#pearl)" stroke="#f6b5d6" stroke-width="2"/>
+    <path d="M764 301h68m-70 10h72m-89 158h106m-111 14h116m-105 14h96" stroke="#ffdcdd" stroke-width="3" opacity=".8"/>
+    <ellipse cx="798" cy="307" rx="20" ry="33" stroke="#b572ab"/><ellipse cx="798" cy="481" rx="33" ry="48" stroke="#b572ab" stroke-width="2"/>
+    <ellipse cx="798" cy="624" rx="88" ry="13" fill="#bc95ba"/><path d="M716 625h164" stroke="#ffe4d1" stroke-width="3"/>
+  </g>
+  <!-- Jin Mao's stepped crown. -->
+  <path d="M1007 621V372h10v-35h9v-25h9v-29h8v-43h6v43h8v29h9v25h9v35h10v249z" fill="url(#gold)" stroke="#bfb3c8" stroke-width="2"/>
+  <path d="M1011 620V375h69v245z" fill="url(#lines)"/><path d="M1046 326v296m-20-264v264m40-264v264" stroke="#e9d8bc" stroke-opacity=".5"/>
+  <!-- World Financial Center: the open trapezoid at its crown. -->
+  <path d="M1102 621V274l14-42h50l14 42v347z" fill="url(#glass)" stroke="#a0bfda" stroke-width="2"/>
+  <path d="m1120 245-8 37h58l-8-37z" fill="#444b77" stroke="#b3cedf" stroke-width="3"/>
+  <path d="M1108 304h66v317h-66z" fill="url(#lines)"/><path d="m1110 620 58-317m-58 0 58 317" stroke="#80b8d0" stroke-opacity=".6" stroke-width="2"/>
+  <!-- Shanghai Tower: tapered, curving glass facade. -->
+  <path d="M1207 621c12-116 2-226 9-333 4-67 13-101 31-126 22 27 38 86 39 138l-8 321z" fill="url(#glass)" stroke="#a0becf" stroke-width="2"/>
+  <path d="M1217 622c40-120 55-213 45-327-5-56-11-96-15-133M1228 622c42-123 57-230 31-385" stroke="#b5d7df" stroke-width="3" opacity=".75"/>
+  <path d="M1218 297h59m-61 29h64m-66 29h66m-66 29h65m-65 29h65m-65 29h65m-65 29h65m-66 29h65m-67 29h65m-67 29h65m-68 29h65" stroke="#a6c7d2" opacity=".35"/>
+  <g fill="#425378"><path d="M865 626v-67h55v-30h59v97zM336 626v-33h140v33zM1338 626v-57h102v57z"/></g>
+  <path d="M0 637q320-10 580-5t860-5v173H0z" fill="url(#water)"/>
+  <path d="M0 635q320-10 580-5t860-5" stroke="#efc8a4" stroke-width="4"/>
+  <g stroke-linecap="round" opacity=".38"><path d="M754 656h84m-71 12h59m-89 13h104m-66 15h45m-93 15h127m-104 15h92" stroke="#ee9fc8" stroke-width="4"/><path d="M1031 651h40m-52 17h64m-56 23h48m-63 25h73" stroke="#ffe0af" stroke-width="3"/><path d="M1223 652h49m-60 17h70m-79 22h84m-61 24h48m-78 20h102" stroke="#a6d4e1" stroke-width="4"/></g>
+  <g stroke="#9aa2cc" stroke-linecap="round" opacity=".28"><path d="M50 681h135m73-21h95m114 37h147m-490 45h174m63 30h90m152-31h86m388 20h105m186-38h129m-341 63h124" stroke-width="2"/></g>
+  <g transform="translate(498 667)"><path d="m0 22 93 0-15 15H18z" fill="#ddc7b8"/><rect x="20" y="7" width="54" height="15" rx="3" fill="#9eb1c9"/><path d="M31 10h7m8 0h7m8 0h6" stroke="#ffe5a5" stroke-width="6"/><path d="M43 6V0h15" stroke="#d7cfdf" stroke-width="2"/><path d="M15 43h80" stroke="#c1b8ce" opacity=".3"/></g>
+</svg>

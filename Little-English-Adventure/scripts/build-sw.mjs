@@ -1,0 +1,14 @@
+import {readdir,readFile,writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {audioCatalog} from './audio-catalog.mjs';
+async function walk(path){let result=[];for(const e of await readdir(path,{withFileTypes:true})){const p=path+'/'+e.name;result.push(...(e.isDirectory()?await walk(p):[p]));}return result;}
+const manifest=JSON.parse(await readFile('dist/audio/manifest.json','utf8'));
+const pilotUrls=new Set((await audioCatalog()).filter(row=>row.episodes.some(id=>['momo-lost-red-balloon','luna-lunch-adventure'].includes(id))).map(row=>manifest.clips[row.key]?.[row.accent]?.url).filter(Boolean));
+const files=(await walk('dist')).filter(p=>!p.endsWith('/sw.js')&&!p.startsWith('dist/quality/')&&(!p.endsWith('.mp3')||pilotUrls.has(p.replace('dist',''))));
+const digest=createHash('sha256');for(const f of files)digest.update(await readFile(f));
+const cache='lea-'+digest.digest('hex').slice(0,12);
+await writeFile('dist/sw.js',`const CACHE=${JSON.stringify(cache)};const FILES=${JSON.stringify(files.map(f=>f.replace('dist','')))};
+self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);for(let i=0;i<FILES.length;i+=8)await cache.addAll(FILES.slice(i,i+8));await self.skipWaiting();})()));
+self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('lea-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',event=>{const request=event.request;const url=new URL(request.url);if(request.method!=='GET'||url.origin!==self.location.origin)return;if(request.mode==='navigate'){event.respondWith(fetch(request).catch(()=>caches.match('/index.html')));return;}const range=request.headers?.get('range');if(range&&url.pathname.startsWith('/audio/')){event.respondWith(caches.open(CACHE).then(async cache=>{const cached=await cache.match(url.pathname);if(!cached)return fetch(request);const match=/^bytes=(\\d*)-(\\d*)$/.exec(range);if(!match)return cached;const data=await cached.arrayBuffer();const start=match[1]?Number(match[1]):Math.max(0,data.byteLength-Number(match[2]));const end=match[1]&&match[2]?Math.min(Number(match[2]),data.byteLength-1):data.byteLength-1;if(start>end||start>=data.byteLength)return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+data.byteLength}});return new Response(data.slice(start,end+1),{status:206,headers:{'Content-Type':cached.headers.get('Content-Type')||'audio/mpeg','Accept-Ranges':'bytes','Content-Range':'bytes '+start+'-'+end+'/'+data.byteLength,'Content-Length':String(end-start+1)}});}));return;}event.respondWith(caches.open(CACHE).then(async cache=>(await cache.match(request))||fetch(request)));});`);
+console.log('Offline precache:',files.length,'files;',cache);

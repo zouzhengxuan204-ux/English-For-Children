@@ -1,0 +1,1628 @@
+{
+  "schemaVersion": 1,
+  "seed": "2026-11-30-mature-d1",
+  "reviewId": "03eeeac31d06cab80c26",
+  "status": "pending-human-listening",
+  "instructions": [
+    "核对美音 / 英音与清楚、自然的发音",
+    "检查停顿、句尾截断、音量异常和人物音色一致性",
+    "到对应场景实际播放，核对画面动作；仅听音频不能核验同步",
+    "用耳机和普通扬声器各检查，合成语音不是可靠口语评分依据"
+  ],
+  "samples": [
+    {
+      "text": "Let’s try together!",
+      "speaker": "momo",
+      "category": "feedback",
+      "contexts": [
+        {
+          "storyId": "momo-lost-red-balloon",
+          "sceneId": "balloon-06"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_5f8966a9d610f0bd8fbbc50f",
+          "text": "Let’s try together!",
+          "accent": "en-US",
+          "character": "momo",
+          "audioFile": "/audio/generated/0898f19aba76eb16567f1a08.mp3",
+          "duration": 2.045,
+          "bytes": 17133,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "191bc3f4dd3041f5cf1276e78a1023662c9dc9088d45fd08c8d5bc611f5d2950",
+          "source": "Kokoro 合成语音 · af_heart · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-06"
+            }
+          ],
+          "technical": {
+            "meanDb": -24.4,
+            "peakDb": -6.5,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_e74de0c77604273f5204a434",
+          "text": "Let’s try together!",
+          "accent": "en-GB",
+          "character": "momo",
+          "audioFile": "/audio/generated/fe4cfe6233fbdaacdaf8b197.mp3",
+          "duration": 2.295,
+          "bytes": 19053,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "2bd693778f759d5c9842e65381b9958592853510c5411aa809e2de23479bd4c7",
+          "source": "Kokoro 合成语音 · bf_emma · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-06"
+            }
+          ],
+          "technical": {
+            "meanDb": -22,
+            "peakDb": -4.7,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Bye-bye!",
+      "speaker": "toto",
+      "category": "dialogue",
+      "contexts": [
+        {
+          "storyId": "momo-lost-red-balloon",
+          "sceneId": "balloon-07",
+          "action": "leave",
+          "dialogueId": "bye"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_877cf95bbc5709e652c84416",
+          "text": "Bye-bye!",
+          "accent": "en-US",
+          "character": "toto",
+          "audioFile": "/audio/generated/22fe124d10b8057558faa5d5.mp3",
+          "duration": 1.795,
+          "bytes": 15021,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "b8825dbe85c238812bc3d7a191e1dbe63dabd659c03191056554bee93d0ba156",
+          "source": "Kokoro 合成语音 · am_michael · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-07",
+              "action": "leave",
+              "dialogueId": "bye"
+            }
+          ],
+          "technical": {
+            "meanDb": -25,
+            "peakDb": -5,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_dc55d873037475f2e928c7b2",
+          "text": "Bye-bye!",
+          "accent": "en-GB",
+          "character": "toto",
+          "audioFile": "/audio/generated/aa5b3d4ad8ce87a03db4edf0.mp3",
+          "duration": 1.47,
+          "bytes": 12525,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "24c5b9882995a4ec7715dce41f0ffa34454873a071669e75e48a813654771de3",
+          "source": "Kokoro 合成语音 · bm_fable · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-07",
+              "action": "leave",
+              "dialogueId": "bye"
+            }
+          ],
+          "technical": {
+            "meanDb": -24.4,
+            "peakDb": -7.2,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Look! Noodles!",
+      "speaker": "luna",
+      "category": "dialogue",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-02",
+          "action": "look",
+          "dialogueId": "noodles"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_67616c2418891d2425370305",
+          "text": "Look! Noodles!",
+          "accent": "en-US",
+          "character": "luna",
+          "audioFile": "/audio/generated/54e6a2c32920e7a4152fc37f.mp3",
+          "duration": 2.195,
+          "bytes": 18285,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "174df0b004df129329b48cd5a05b15bed558a899e22741d079ea0c7923826d63",
+          "source": "Kokoro 合成语音 · af_bella · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-02",
+              "action": "look",
+              "dialogueId": "noodles"
+            }
+          ],
+          "technical": {
+            "meanDb": -24,
+            "peakDb": -8.7,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_fac890be2d19545757e52658",
+          "text": "Look! Noodles!",
+          "accent": "en-GB",
+          "character": "luna",
+          "audioFile": "/audio/generated/309335d6c23493cfae064c5e.mp3",
+          "duration": 2.145,
+          "bytes": 17901,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "da79ea58168813a026e68dfe005b894030ffc791e806b810a174e3e02b747f0b",
+          "source": "Kokoro 合成语音 · bf_isabella · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-02",
+              "action": "look",
+              "dialogueId": "noodles"
+            }
+          ],
+          "technical": {
+            "meanDb": -22.4,
+            "peakDb": -3.6,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Here you are.",
+      "speaker": "leo",
+      "category": "dialogue",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-05",
+          "action": "serve",
+          "dialogueId": "serve"
+        },
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-05"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_4d09c763c7ea4c2cad1bb658",
+          "text": "Here you are.",
+          "accent": "en-US",
+          "character": "leo",
+          "audioFile": "/audio/generated/3dd7edbeb352a6029c73bcd6.mp3",
+          "duration": 1.67,
+          "bytes": 14061,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "8eaa99449f74ab3742268899162e6fc6fe2360d031d34be4af89d64e6f77a116",
+          "source": "Kokoro 合成语音 · am_puck · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-05",
+              "action": "serve",
+              "dialogueId": "serve"
+            },
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-05"
+            }
+          ],
+          "technical": {
+            "meanDb": -19.3,
+            "peakDb": -3.7,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_a92bb574992d36abeba93154",
+          "text": "Here you are.",
+          "accent": "en-GB",
+          "character": "leo",
+          "audioFile": "/audio/generated/2c6d7498d85e61cfffa0bdc0.mp3",
+          "duration": 1.97,
+          "bytes": 16557,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "c19dabbc6aaf8463a83b51129dd882cdba0cdd546712173a5b57b90733bb2ae9",
+          "source": "Kokoro 合成语音 · bm_george · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-05",
+              "action": "serve",
+              "dialogueId": "serve"
+            },
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-05"
+            }
+          ],
+          "technical": {
+            "meanDb": -22.3,
+            "peakDb": -6.4,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "I want some rice.",
+      "speaker": "luna",
+      "category": "dialogue",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-03",
+          "action": "point",
+          "dialogueId": "want-rice"
+        },
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-03",
+          "interaction": "order-rice"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_718cbe2274a3d68b4791d818",
+          "text": "I want some rice.",
+          "accent": "en-US",
+          "character": "luna",
+          "audioFile": "/audio/generated/f64293e2abdf9311773a71d2.mp3",
+          "duration": 2.145,
+          "bytes": 17901,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "b3905ec43c454e8e258eb9b2ac5871bcb33901dc7d9bdb5c161728257676115f",
+          "source": "Kokoro 合成语音 · af_bella · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-03",
+              "action": "point",
+              "dialogueId": "want-rice"
+            },
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-03",
+              "interaction": "order-rice"
+            }
+          ],
+          "technical": {
+            "meanDb": -24.5,
+            "peakDb": -1.5,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_7f37eb8e7d3d8c5592046f66",
+          "text": "I want some rice.",
+          "accent": "en-GB",
+          "character": "luna",
+          "audioFile": "/audio/generated/75088d8c9ca43590e9498eb5.mp3",
+          "duration": 2.32,
+          "bytes": 19245,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "bfac4399869379b024a12d764c2ea1e48d1e7465a5147cbd06cd2b4366dd364b",
+          "source": "Kokoro 合成语音 · bf_isabella · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-03",
+              "action": "point",
+              "dialogueId": "want-rice"
+            },
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-03",
+              "interaction": "order-rice"
+            }
+          ],
+          "technical": {
+            "meanDb": -18.6,
+            "peakDb": -1.7,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Rice, please!",
+      "speaker": "luna",
+      "category": "feedback",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-03"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_0e15d2ac7681409d8c36c4b7",
+          "text": "Rice, please!",
+          "accent": "en-US",
+          "character": "luna",
+          "audioFile": "/audio/generated/d74f7fec9b12327db382eee0.mp3",
+          "duration": 2.045,
+          "bytes": 17133,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "f163b59cc050ff6e4874914e5405e30f019ba4bdf76f949c73d11d873bda7f90",
+          "source": "Kokoro 合成语音 · af_bella · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-03"
+            }
+          ],
+          "technical": {
+            "meanDb": -24.8,
+            "peakDb": -4.7,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_916dbbe1e2aaed697a1c8f86",
+          "text": "Rice, please!",
+          "accent": "en-GB",
+          "character": "luna",
+          "audioFile": "/audio/generated/b0152e9f8d686770d81b0ffc.mp3",
+          "duration": 2.145,
+          "bytes": 17901,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "ad696d16d385f461fb5bfb9c4cde4ce5c737c5e711765c9176ae18c44077ae2e",
+          "source": "Kokoro 合成语音 · bf_isabella · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-03"
+            }
+          ],
+          "technical": {
+            "meanDb": -18.6,
+            "peakDb": -1.5,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "A banana, please.",
+      "speaker": "luna",
+      "category": "branch",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-05",
+          "choice": "banana"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_ec7e936ba0dc42eaf0ea7419",
+          "text": "A banana, please.",
+          "accent": "en-US",
+          "character": "luna",
+          "audioFile": "/audio/generated/4d80497d8cf7154b63186a1e.mp3",
+          "duration": 2.32,
+          "bytes": 19245,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "98badf969294d66b2917c7adf9bab7ca1cad0210eb9db31f1727e172aa70e43b",
+          "source": "Kokoro 合成语音 · af_bella · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-05",
+              "choice": "banana"
+            }
+          ],
+          "technical": {
+            "meanDb": -24.3,
+            "peakDb": -5.3,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_6b1cc4debdca41094a3975f8",
+          "text": "A banana, please.",
+          "accent": "en-GB",
+          "character": "luna",
+          "audioFile": "/audio/generated/a02f7c3d1dacd6c5534b2b77.mp3",
+          "duration": 2.395,
+          "bytes": 19821,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "ed9f76b3a18d0badfb8f7fdfacd381fe9b4e925d3980a0677f502367973c5fa6",
+          "source": "Kokoro 合成语音 · bf_isabella · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-05",
+              "choice": "banana"
+            }
+          ],
+          "technical": {
+            "meanDb": -18.6,
+            "peakDb": -1.7,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Balloon!",
+      "speaker": "momo",
+      "category": "object",
+      "contexts": [
+        {
+          "storyId": "momo-lost-red-balloon"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_80cf0635a94591f04759f561",
+          "text": "Balloon!",
+          "accent": "en-US",
+          "character": "momo",
+          "audioFile": "/audio/generated/b85ec91f3487cf01c1769c33.mp3",
+          "duration": 1.67,
+          "bytes": 14061,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "3070aca65ea35312db21167978bf1ee96f7ab02bb65819be7f36a5bde29791d7",
+          "source": "Kokoro 合成语音 · af_heart · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon"
+            }
+          ],
+          "technical": {
+            "meanDb": -24.9,
+            "peakDb": -4.7,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_473a332ed56beb0b5d570278",
+          "text": "Balloon!",
+          "accent": "en-GB",
+          "character": "momo",
+          "audioFile": "/audio/generated/0abd7205b240e4a427f01801.mp3",
+          "duration": 1.57,
+          "bytes": 13293,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "5840f03f7012e0731b2837005e5dace78997269eece0c65e3189ef3bc3a3db82",
+          "source": "Kokoro 合成语音 · bf_emma · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon"
+            }
+          ],
+          "technical": {
+            "meanDb": -22.3,
+            "peakDb": -4.2,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Let’s look at our story again.",
+      "speaker": "luna",
+      "category": "recall",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-06"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_fdedee565319bf675685df86",
+          "text": "Let’s look at our story again.",
+          "accent": "en-US",
+          "character": "luna",
+          "audioFile": "/audio/generated/878c5c3b26976d0bc67103b1.mp3",
+          "duration": 2.695,
+          "bytes": 22317,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "60d75e60f7484894dc47d0855115d913c20f3ba9e1283acdb40d0b9ab3431c29",
+          "source": "Kokoro 合成语音 · af_bella · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-06"
+            }
+          ],
+          "technical": {
+            "meanDb": -23.8,
+            "peakDb": -5.3,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_1e8bd4846f7354625a6bba6b",
+          "text": "Let’s look at our story again.",
+          "accent": "en-GB",
+          "character": "luna",
+          "audioFile": "/audio/generated/21e1200ebc4b2067b7ed4464.mp3",
+          "duration": 2.77,
+          "bytes": 22893,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "271495bc9bf57854d740d5fa20c94d7a83837d655483a762f3ee586b15f3156a",
+          "source": "Kokoro 合成语音 · bf_isabella · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-06"
+            }
+          ],
+          "technical": {
+            "meanDb": -19,
+            "peakDb": -0.3,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Water, please. Thank you!",
+      "speaker": "luna",
+      "category": "family",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_8f2fa4d3b97fcdfd9a4f0785",
+          "text": "Water, please. Thank you!",
+          "accent": "en-US",
+          "character": "luna",
+          "audioFile": "/audio/generated/2d415205cf32dbad27a35231.mp3",
+          "duration": 2.72,
+          "bytes": 22509,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "6a1d877949e97b3b4e0d0d398bb90fac7074a95ec29708f36ba0ec330642bf36",
+          "source": "Kokoro 合成语音 · af_bella · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure"
+            }
+          ],
+          "technical": {
+            "meanDb": -23.5,
+            "peakDb": -6.7,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_209a26df05d21ab60b98ec21",
+          "text": "Water, please. Thank you!",
+          "accent": "en-GB",
+          "character": "luna",
+          "audioFile": "/audio/generated/7d7d6ebadb8792e1f8093571.mp3",
+          "duration": 2.745,
+          "bytes": 22701,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "48cb8d543d6bfdf5e4dc4317bd2ffa09625e0f1e751fa8bed18a446529594b57",
+          "source": "Kokoro 合成语音 · bf_isabella · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure"
+            }
+          ],
+          "technical": {
+            "meanDb": -18,
+            "peakDb": -0.9,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Can you help me?",
+      "speaker": "momo",
+      "category": "dialogue",
+      "contexts": [
+        {
+          "storyId": "momo-lost-red-balloon",
+          "sceneId": "balloon-04",
+          "action": "point",
+          "dialogueId": "help"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_c2bed34a8d959058c6dc58ed",
+          "text": "Can you help me?",
+          "accent": "en-US",
+          "character": "momo",
+          "audioFile": "/audio/generated/33821356ad6634810c909808.mp3",
+          "duration": 1.795,
+          "bytes": 15021,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "9ab47f10d442b6cb73f047156953c55b3d58ed39a46b8cbf57907f6935cbc1da",
+          "source": "Kokoro 合成语音 · af_heart · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-04",
+              "action": "point",
+              "dialogueId": "help"
+            }
+          ],
+          "technical": {
+            "meanDb": -23.9,
+            "peakDb": -5.5,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_44a70efffbe39ddc34eeb78f",
+          "text": "Can you help me?",
+          "accent": "en-GB",
+          "character": "momo",
+          "audioFile": "/audio/generated/ee468b5bb4b4935336a7ef21.mp3",
+          "duration": 2.095,
+          "bytes": 17517,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "ed29ac9aec6ef334cf14fde7ed180cdcccda8133030149a7b76272f68740c40a",
+          "source": "Kokoro 合成语音 · bf_emma · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-04",
+              "action": "point",
+              "dialogueId": "help"
+            }
+          ],
+          "technical": {
+            "meanDb": -22.1,
+            "peakDb": -5,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Let’s try together!",
+      "speaker": "luna",
+      "category": "feedback",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-04"
+        },
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-06"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_5884d645f1c6683a4ac6cd5d",
+          "text": "Let’s try together!",
+          "accent": "en-US",
+          "character": "luna",
+          "audioFile": "/audio/generated/f834451f250c2f8f022c4c1a.mp3",
+          "duration": 2.22,
+          "bytes": 18477,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "85f17901d4df3df6d9cac0c9fa59167c6ddef83c133f139134eea86aec10c199",
+          "source": "Kokoro 合成语音 · af_bella · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-04"
+            },
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-06"
+            }
+          ],
+          "technical": {
+            "meanDb": -24,
+            "peakDb": -5.8,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_2c36f8323b4d705d6d527d91",
+          "text": "Let’s try together!",
+          "accent": "en-GB",
+          "character": "luna",
+          "audioFile": "/audio/generated/5715ab752227ad0a1d84c193.mp3",
+          "duration": 2.295,
+          "bytes": 19053,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "38a34d0934f413b17d108c74b831cfecb0124f830759f9f84ea64a2b6c51a0ca",
+          "source": "Kokoro 合成语音 · bf_isabella · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-04"
+            },
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-06"
+            }
+          ],
+          "technical": {
+            "meanDb": -24,
+            "peakDb": -3.3,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Can I have some water, please?",
+      "speaker": "luna",
+      "category": "dialogue",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-04",
+          "action": "point",
+          "dialogueId": "water"
+        },
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-04",
+          "interaction": "bring-water"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_8067dfc2f489b2a5a1e57018",
+          "text": "Can I have some water, please?",
+          "accent": "en-US",
+          "character": "luna",
+          "audioFile": "/audio/generated/6a0bdfcf41610740467801bb.mp3",
+          "duration": 2.77,
+          "bytes": 22893,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "38cda327d424d1614cd45b4e60abd3fb9743496d8f44c22ef505d4841809dfe6",
+          "source": "Kokoro 合成语音 · af_bella · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-04",
+              "action": "point",
+              "dialogueId": "water"
+            },
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-04",
+              "interaction": "bring-water"
+            }
+          ],
+          "technical": {
+            "meanDb": -24,
+            "peakDb": -7.5,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_bfe7d7a1a8f742908003a7c0",
+          "text": "Can I have some water, please?",
+          "accent": "en-GB",
+          "character": "luna",
+          "audioFile": "/audio/generated/fb8ebb673f236f482ad1a008.mp3",
+          "duration": 2.97,
+          "bytes": 24429,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "6b1f84ce82851a53a9aabe8adcd5ac4ff2cddcf8654fc3474308df0ebd91588b",
+          "source": "Kokoro 合成语音 · bf_isabella · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-04",
+              "action": "point",
+              "dialogueId": "water"
+            },
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-04",
+              "interaction": "bring-water"
+            }
+          ],
+          "technical": {
+            "meanDb": -18.9,
+            "peakDb": -2.9,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Look!",
+      "speaker": "momo",
+      "category": "dialogue",
+      "contexts": [
+        {
+          "storyId": "momo-lost-red-balloon",
+          "sceneId": "balloon-05",
+          "action": "point",
+          "dialogueId": "look"
+        },
+        {
+          "storyId": "momo-lost-red-balloon"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_0a984f1a4a28eb340055a851",
+          "text": "Look!",
+          "accent": "en-US",
+          "character": "momo",
+          "audioFile": "/audio/generated/e2df362d33f7707fd0f8a331.mp3",
+          "duration": 1.545,
+          "bytes": 13101,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "77a715f5e8a291a7f547f7d1504e9fa61e856301cf357985cf3703157acf1fce",
+          "source": "Kokoro 合成语音 · af_heart · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-05",
+              "action": "point",
+              "dialogueId": "look"
+            },
+            {
+              "storyId": "momo-lost-red-balloon"
+            }
+          ],
+          "technical": {
+            "meanDb": -24.5,
+            "peakDb": -6.9,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_bc41f12f685bc5f614ad9507",
+          "text": "Look!",
+          "accent": "en-GB",
+          "character": "momo",
+          "audioFile": "/audio/generated/365c7fd92523451d6f53ebf8.mp3",
+          "duration": 1.195,
+          "bytes": 10221,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "779ea1d1974544c1f17ec9fcbf151aec13161c40af7eb6e14d9f7c9a243b60bc",
+          "source": "Kokoro 合成语音 · bf_emma · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-05",
+              "action": "point",
+              "dialogueId": "look"
+            },
+            {
+              "storyId": "momo-lost-red-balloon"
+            }
+          ],
+          "technical": {
+            "meanDb": -22.3,
+            "peakDb": -4.9,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Thank you!",
+      "speaker": "momo",
+      "category": "feedback",
+      "contexts": [
+        {
+          "storyId": "momo-lost-red-balloon",
+          "sceneId": "balloon-06"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_ed01e7338cc69524e48160e9",
+          "text": "Thank you!",
+          "accent": "en-US",
+          "character": "momo",
+          "audioFile": "/audio/generated/7fc71d947d716a8243ae83ca.mp3",
+          "duration": 1.72,
+          "bytes": 14445,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "6d8f28d0a589303156e32c2036e3f7ee0215331e13b5a9a9a55958ae3652978a",
+          "source": "Kokoro 合成语音 · af_heart · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-06"
+            }
+          ],
+          "technical": {
+            "meanDb": -24,
+            "peakDb": -5.6,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_b9ef42edbea28464c21a37a7",
+          "text": "Thank you!",
+          "accent": "en-GB",
+          "character": "momo",
+          "audioFile": "/audio/generated/7b4ce5c9decdc63023f263f4.mp3",
+          "duration": 1.72,
+          "bytes": 14445,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "4fa78f064acdd13202f564d432c2de60fe625032712dd48d951a6edf9855cb1f",
+          "source": "Kokoro 合成语音 · bf_emma · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-06"
+            }
+          ],
+          "technical": {
+            "meanDb": -22.3,
+            "peakDb": -4.2,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Look at my red balloon!",
+      "speaker": "momo",
+      "category": "dialogue",
+      "contexts": [
+        {
+          "storyId": "momo-lost-red-balloon",
+          "sceneId": "balloon-07",
+          "action": "happy",
+          "dialogueId": "remember"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_b8901ddd04eb97da684ff555",
+          "text": "Look at my red balloon!",
+          "accent": "en-US",
+          "character": "momo",
+          "audioFile": "/audio/generated/70bb9037c9ea44402a169c2b.mp3",
+          "duration": 2.17,
+          "bytes": 18093,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "677993631f1e0993b9d000b443b439800e109f382f2c9c51a4568de232f95e55",
+          "source": "Kokoro 合成语音 · af_heart · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-07",
+              "action": "happy",
+              "dialogueId": "remember"
+            }
+          ],
+          "technical": {
+            "meanDb": -24.9,
+            "peakDb": -8.2,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_2e67f5058655e2fd48289949",
+          "text": "Look at my red balloon!",
+          "accent": "en-GB",
+          "character": "momo",
+          "audioFile": "/audio/generated/098d2f1f4998b8663f20c8f6.mp3",
+          "duration": 2.57,
+          "bytes": 21357,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "28c8b5dab998078201a3ded8383b8bf73b0e015e79ed67608fc2ba8ca93410d9",
+          "source": "Kokoro 合成语音 · bf_emma · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "momo-lost-red-balloon"
+          ],
+          "contexts": [
+            {
+              "storyId": "momo-lost-red-balloon",
+              "sceneId": "balloon-07",
+              "action": "happy",
+              "dialogueId": "remember"
+            }
+          ],
+          "technical": {
+            "meanDb": -21.9,
+            "peakDb": -2.8,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "I like apples!",
+      "speaker": "luna",
+      "category": "dialogue",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-06",
+          "action": "happy",
+          "dialogueId": "apple"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_ee46b82e0fb73c82bed70781",
+          "text": "I like apples!",
+          "accent": "en-US",
+          "character": "luna",
+          "audioFile": "/audio/generated/23b16622eec36fa56b43da86.mp3",
+          "duration": 2.12,
+          "bytes": 17709,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "e38c537743da5a7c9f781f2d6a9ea818385715a9711d7bf5174c117bec75572b",
+          "source": "Kokoro 合成语音 · af_bella · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-06",
+              "action": "happy",
+              "dialogueId": "apple"
+            }
+          ],
+          "technical": {
+            "meanDb": -24.5,
+            "peakDb": -7.6,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_02ffbfcec94c6a492779104c",
+          "text": "I like apples!",
+          "accent": "en-GB",
+          "character": "luna",
+          "audioFile": "/audio/generated/e56858ca2087a44b843a89cc.mp3",
+          "duration": 2.32,
+          "bytes": 19245,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "c987851631e75bfc408183f448ae6331927580266466850a846277f46ef3b2c9",
+          "source": "Kokoro 合成语音 · bf_isabella · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-06",
+              "action": "happy",
+              "dialogueId": "apple"
+            }
+          ],
+          "technical": {
+            "meanDb": -18.8,
+            "peakDb": -0.9,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Noodles!",
+      "speaker": "luna",
+      "category": "object",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_d603ba9ee867ab5aa5ea5f6e",
+          "text": "Noodles!",
+          "accent": "en-US",
+          "character": "luna",
+          "audioFile": "/audio/generated/e11722c10be251b699e4c53d.mp3",
+          "duration": 1.745,
+          "bytes": 14637,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "d3a8f02a11468fe3b6ca8ed4643fa6e227f822df925c04bba279fe6cbea48994",
+          "source": "Kokoro 合成语音 · af_bella · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure"
+            }
+          ],
+          "technical": {
+            "meanDb": -23.5,
+            "peakDb": -8.5,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_e9a6cd00e213f1472ad6150a",
+          "text": "Noodles!",
+          "accent": "en-GB",
+          "character": "luna",
+          "audioFile": "/audio/generated/062feea16451e5cd2ac79dce.mp3",
+          "duration": 1.82,
+          "bytes": 15213,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "8a22ca28a5221373b553d32b633d181bb090e3e1c5ea2765c5a042db0f73e641",
+          "source": "Kokoro 合成语音 · bf_isabella · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure"
+            }
+          ],
+          "technical": {
+            "meanDb": -17.9,
+            "peakDb": -1.4,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "Bye-bye!",
+      "speaker": "leo",
+      "category": "dialogue",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure",
+          "sceneId": "lunch-06",
+          "action": "wave",
+          "dialogueId": "bye"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_b76b5bbfdb3b79af7b3f134f",
+          "text": "Bye-bye!",
+          "accent": "en-US",
+          "character": "leo",
+          "audioFile": "/audio/generated/3202462566188cccaede34bb.mp3",
+          "duration": 1.495,
+          "bytes": 12717,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "5c232c3c0040fcbb1be13c2175808738eb86f069a60b7928eaf1836f42617bd8",
+          "source": "Kokoro 合成语音 · am_puck · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-06",
+              "action": "wave",
+              "dialogueId": "bye"
+            }
+          ],
+          "technical": {
+            "meanDb": -20.3,
+            "peakDb": -2.8,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_ad52ca16d9618e552e48eed6",
+          "text": "Bye-bye!",
+          "accent": "en-GB",
+          "character": "leo",
+          "audioFile": "/audio/generated/d89cb51ca5f9db6229b8f9ef.mp3",
+          "duration": 1.77,
+          "bytes": 14829,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "35528bf47069e548a74b2b7038ae670eb386293d4791b1e7f77a8547720852de",
+          "source": "Kokoro 合成语音 · bm_george · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure",
+              "sceneId": "lunch-06",
+              "action": "wave",
+              "dialogueId": "bye"
+            }
+          ],
+          "technical": {
+            "meanDb": -22.8,
+            "peakDb": -6.9,
+            "flags": []
+          }
+        }
+      }
+    },
+    {
+      "text": "A banana!",
+      "speaker": "luna",
+      "category": "object",
+      "contexts": [
+        {
+          "storyId": "luna-lunch-adventure"
+        }
+      ],
+      "clips": {
+        "en-US": {
+          "audioId": "speech_62a106256e81fb7e98fc25db",
+          "text": "A banana!",
+          "accent": "en-US",
+          "character": "luna",
+          "audioFile": "/audio/generated/604e07db78284407ecdb2e17.mp3",
+          "duration": 1.845,
+          "bytes": 15405,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "7994e506b4c56f24ec0a4c6e83b1b3906bbc3ddf03791293a8372ecc12a7db67",
+          "source": "Kokoro 合成语音 · af_bella · en-US",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure"
+            }
+          ],
+          "technical": {
+            "meanDb": -26.1,
+            "peakDb": -6.4,
+            "flags": []
+          }
+        },
+        "en-GB": {
+          "audioId": "speech_6277c44ee7599de926c1e474",
+          "text": "A banana!",
+          "accent": "en-GB",
+          "character": "luna",
+          "audioFile": "/audio/generated/0ecf4cca5b5dda26cb63db3c.mp3",
+          "duration": 1.92,
+          "bytes": 15981,
+          "sampleRate": 24000,
+          "channels": 1,
+          "sha256": "208efa8cd765544e0598e54c749250fcacba121f0e52f8f704e2c76108a04170",
+          "source": "Kokoro 合成语音 · bf_isabella · en-GB",
+          "kind": "tts",
+          "license": "Kokoro-82M v1.0 / Apache-2.0; original project script. See /audio/NOTICE.txt.",
+          "licenseStatus": "Apache-2.0 notice and model attribution included; generated original script",
+          "reviewStatus": "pending-human-listening",
+          "episodes": [
+            "luna-lunch-adventure"
+          ],
+          "contexts": [
+            {
+              "storyId": "luna-lunch-adventure"
+            }
+          ],
+          "technical": {
+            "meanDb": -18.8,
+            "peakDb": -2.9,
+            "flags": []
+          }
+        }
+      }
+    }
+  ]
+}

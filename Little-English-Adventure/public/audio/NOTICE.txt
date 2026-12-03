@@ -1,0 +1,22 @@
+Little English Adventure — generated speech attribution
+
+Original English scripts: Little English Adventure project.
+Speech engine and weights: Kokoro-82M v1.0, hexgrad, Apache License 2.0.
+ONNX conversion: onnx-community/Kokoro-82M-v1.0-ONNX, Apache License 2.0.
+Inference library: kokoro-js 1.2.1, Apache License 2.0.
+The Apache license is included as KOKORO-LICENSE.txt.
+
+Model source: https://huggingface.co/hexgrad/Kokoro-82M
+ONNX source: https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
+Library source: https://github.com/hexgrad/kokoro
+
+American: Momo/narrator af_heart; Leo am_puck; Luna af_bella; Toto am_michael.
+British: Momo/narrator bf_emma; Leo bm_george; Luna bf_isabella; Toto bm_fable.
+Distinct locale voices are used, not pitch-shifted imitations.
+Generated locally on CPU at 0.9 speaking speed, encoded as 24 kHz / 64 kbps MP3.
+These are synthetic voices, not human recordings or celebrity impersonations.
+They are not professionally certified pronunciation assessment resources.
+Independent phoneme recordings remain a separate reviewed-resource interface.
+
+The model, native runtime, and language conversion dependencies are development
+tools only. Browsers receive ordinary audio files; no child data is sent to them.

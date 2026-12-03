@@ -1,0 +1,26 @@
+[
+  {
+    "audioId": "speech_fac890be2d19545757e52658",
+    "text": "Look! Noodles!",
+    "accent": "en-GB",
+    "inputHash": "c9bd7c29a51bff6feaa8f7230d62d3488ab816c0ce2eb41a9d41982b2cbfe4e8",
+    "outputHash": "da79ea58168813a026e68dfe005b894030ffc791e806b810a174e3e02b747f0b",
+    "gainDb": -3.7281747454218697,
+    "decodedPeakBefore": 1.0874485969543457,
+    "decodedPeakAfter": 0.6591081023216248,
+    "method": "measured linear attenuation and MP3 re-encode; no pitch, speed, or voice change",
+    "reviewStatus": "pending-human-listening"
+  },
+  {
+    "audioId": "speech_2c36f8323b4d705d6d527d91",
+    "text": "Let’s try together!",
+    "accent": "en-GB",
+    "inputHash": "91d8f13b4bf24a3b7792b1772fb5247677ac1c58ba3584f101b86d93b88792d6",
+    "outputHash": "38a34d0934f413b17d108c74b831cfecb0124f830759f9f84ea64a2b6c51a0ca",
+    "gainDb": -4.517234397423235,
+    "decodedPeakBefore": 1.190862774848938,
+    "decodedPeakAfter": 0.683037519454956,
+    "method": "measured linear attenuation and MP3 re-encode; no pitch, speed, or voice change",
+    "reviewStatus": "pending-human-listening"
+  }
+]

@@ -1,0 +1,49 @@
+/* Original, local SVG scenery: no image CDN, video, or animation loop. */
+:root { background: #172442; }
+body { background: #172442 url('/art/shanghai-night.svg') center bottom / cover fixed; }
+.app { background: linear-gradient(180deg,#14213b40,#14213bb8 70%); }
+.topbar { background:#172543e8; border-color:#b5c7e026; }
+.topbar .crumb { color:#d0dcee; }
+.topbar .star-count strong { color:#ffe3a0; }
+.sidebar { background:#f9fbfff5; border-color:#d3dceb; }
+.page-intro h1, .main-wrap main>.section-head h2, .section-head h2 { color:#f5f4ff; }
+.page-intro .eyebrow, .intro-copy, .section-kicker { color:#c1cde2; }
+.section-head .text-button { color:#e4d8f7; }
+.section-toolbar { background:#f8faff; padding:12px 18px; border-radius:15px; }
+.hero { min-height:410px; background:#26365c url('/art/shanghai-night.svg') center 64% / cover; border:1px solid #afafd94f; box-shadow:0 20px 55px #09152e30; }
+.hero::after { content:''; position:absolute; inset:0; pointer-events:none; background:linear-gradient(90deg,#182947ed 0%,#182947df 28%,#18294750 56%,transparent 78%); }
+.hero-copy { width:57%; padding:36px 0 30px 36px; z-index:3; }
+.hero-copy h2 { color:#fff8ef; font-size:37px; }
+.hero-copy h2>span { color:#ffdc8b; }
+.hero-copy p { color:#e0e5f1; font-size:15px; }
+.hero-label { color:#f0e4ff; background:#38476dbd; border-color:#8b94b95c; font-size:12px; }
+.hero-label>span { background:#efc878; }
+.hero-foot { color:#d6dbee; font-size:12px; }
+.hero-art.story-hero-art { width:43%; z-index:2; opacity:1; }
+.hero-art:before { display:none; }
+.story-hero-art .episode-cover>.story-backdrop { display:none; }
+.story-hero-art .cover-character { left:0; bottom:-3%; width:66%; height:75%; filter:drop-shadow(0 10px 12px #13213d6b); }
+.story-hero-art .cover-object { left:42%; top:71%; width:27%; height:25%; }
+.story-hero-art .speech-bubble { top:36px; left:8%; color:#52638a; background:#fff6e8; font-size:20px; }
+.story-hero-art .speech-bubble span { color:#637492; font-size:12px; }
+.story-hero-art .spark-one { top:54%; left:63%; }
+.story-hero-art .spark-two { left:3%; top:55%; }
+.hero-art .floating-star { color:#ffe2a4; }
+footer,footer small { color:#c7d5e7; } footer>svg { color:#d7c89f; }
+.episode-card,.world-card,.game-card,.paper-panel { box-shadow:0 8px 24px #09152b20; }
+@media (max-width:1100px) { .hero-copy h2 { font-size:32px; } .hero-copy { padding-left:26px; } }
+@media (max-width:700px) {
+  body { background-attachment:scroll; background-size:auto 950px; background-position:center top; background-repeat:no-repeat; }
+  .hero { min-height:500px; background-position:65% bottom; background-size:auto 100%; }
+  .hero::after { background:linear-gradient(180deg,#192a4ded 0%,#192a4dce 48%,#192a4d08 75%); }
+  .hero-copy { width:100%; padding:24px 23px; }
+  .hero-copy h2 { font-size:30px; margin:13px 0 8px; }
+  .hero-copy p { font-size:14px; }
+  .hero-foot { font-size:11px; margin-top:14px; }
+  .hero-art.story-hero-art { inset:auto 0 0 auto; height:195px; width:55%; }
+  .story-hero-art .cover-character { height:100%; width:80%; left:0; }
+  .story-hero-art .cover-object { width:32%; height:38%; left:54%; top:60%; }
+  .hero-label { font-size:11px; }
+  .hero .button.adventure-button { margin-top:16px; }
+  .sidebar { background:#f8faff; }
+}
